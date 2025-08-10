@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f7fa;
+    color: #2c3e50;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #ffffff;
+    border-bottom: 3px solid #3498db;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+
+.header h1 {
+    font-size: 2.2em;
+    color: #34495e;
+    margin: 0;
+    font-weight: 600;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    max-width: 900px;
+    width: 100%;
+}
+
+.intro, .image-section, .button-section {
+    margin-bottom: 30px;
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #ecf0f1;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.intro h2 {
+    color: #2980b9;
+    font-size: 1.6em;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.intro p {
+    font-size: 1.1em;
+    color: #7f8c8d;
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+a {
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #c0392b;
+}
+
+.image-section img {
+    width: 100%;
+    max-width: 300px;
+    border: 2px solid #bdc3c7;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+}
+
+.button-section {
+    text-align: center;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #2ecc71;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+    background-color: #27ae60;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ffffff;
+    border-top: 1px solid #ecf0f1;
+    width: 100%;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    margin-top: auto;
+}
+
+.footer p {
+    margin: 0;
+    color: #7f8c8d;
+    font-size: 0.9em;
+}
